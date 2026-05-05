@@ -1,0 +1,6 @@
+{
+  "name": "RankMe",
+  "description": "AI-powered study application for JAMB, WAEC, and Post-UTME preparation featuring personalized paths, diagnostics, and competitive leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI study recommendations", "Practice quizzes", "Progress analytics", "Competitive leaderboard"]
+}
